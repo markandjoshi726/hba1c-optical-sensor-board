@@ -1,0 +1,720 @@
+ERC report (2026-12-28T02:01:24, Encoding UTF8)
+Report includes: Errors, Warnings
+
+***** Sheet /
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_Phoenix_MSTB'
+    ; warning
+    @(22.86 mm, 34.29 mm): Symbol X1 [Conn_01x02_Pin]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Connector'
+    ; warning
+    @(22.86 mm, 34.29 mm): Symbol X1 [Conn_01x02_Pin]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(22.86 mm, 193.04 mm): Symbol #PWR036 [+5V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(22.86 mm, 201.93 mm): Symbol C1 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(22.86 mm, 201.93 mm): Symbol C1 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(22.86 mm, 212.09 mm): Symbol #PWR037 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(27.94 mm, 54.61 mm): Symbol #PWR010 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(33.02 mm, 193.04 mm): Symbol #PWR038 [+5V]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(33.02 mm, 212.09 mm): Symbol #PWR039 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(35.56 mm, 203.20 mm): Symbol U1 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(35.56 mm, 203.20 mm): Symbol U1 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(36.83 mm, 111.76 mm): Symbol C3 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(36.83 mm, 111.76 mm): Symbol C3 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(36.83 mm, 123.19 mm): Symbol R1 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(36.83 mm, 123.19 mm): Symbol R1 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(36.83 mm, 142.24 mm): Symbol U1 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(36.83 mm, 142.24 mm): Symbol U1 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_THT'
+    ; warning
+    @(38.10 mm, 45.72 mm): Symbol C25 [C_Polarized]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(38.10 mm, 45.72 mm): Symbol C25 [C_Polarized]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(38.10 mm, 54.61 mm): Symbol #PWR09 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_THT'
+    ; warning
+    @(38.10 mm, 95.25 mm): Symbol D1 [D_Photo]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(38.10 mm, 95.25 mm): Symbol D1 [D_Photo]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Inductor_SMD'
+    ; warning
+    @(46.99 mm, 34.29 mm): Symbol L1 [L]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(46.99 mm, 34.29 mm): Symbol L1 [L]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(54.61 mm, 96.52 mm): Symbol #PWR011 [+5V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(54.61 mm, 105.41 mm): Symbol R6 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(54.61 mm, 105.41 mm): Symbol R6 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(54.61 mm, 121.92 mm): Symbol R30 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(54.61 mm, 121.92 mm): Symbol R30 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(54.61 mm, 130.81 mm): Symbol #PWR013 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(58.42 mm, 24.13 mm): Symbol #PWR01 [+12V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Diode_SMD'
+    ; warning
+    @(58.42 mm, 45.72 mm): Symbol C2 [C_Polarized]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(58.42 mm, 45.72 mm): Symbol C2 [C_Polarized]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(58.42 mm, 54.61 mm): Symbol #PWR08 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(64.77 mm, 27.94 mm): Symbol #FLG01 [PWR_FLAG]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(64.77 mm, 121.92 mm): Symbol C6 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(64.77 mm, 121.92 mm): Symbol C6 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(64.77 mm, 130.81 mm): Symbol #PWR012 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(68.58 mm, 45.72 mm): Symbol C4 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(68.58 mm, 45.72 mm): Symbol C4 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(68.58 mm, 54.61 mm): Symbol #PWR07 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(73.66 mm, 171.45 mm): Symbol R2 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(73.66 mm, 171.45 mm): Symbol R2 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(73.66 mm, 181.61 mm): Symbol #PWR014 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(73.66 mm, 234.95 mm): Symbol R3 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(73.66 mm, 234.95 mm): Symbol R3 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(73.66 mm, 245.11 mm): Symbol #PWR015 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(78.74 mm, 34.29 mm): Symbol IC1 [LM1117DT-5.0]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Regulator_Linear'
+    ; warning
+    @(78.74 mm, 34.29 mm): Symbol IC1 [LM1117DT-5.0]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(78.74 mm, 54.61 mm): Symbol #PWR06 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(81.28 mm, 115.57 mm): Symbol U1 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(81.28 mm, 115.57 mm): Symbol U1 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(83.82 mm, 134.62 mm): Symbol C7 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(83.82 mm, 134.62 mm): Symbol C7 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(83.82 mm, 158.75 mm): Symbol U1 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(83.82 mm, 158.75 mm): Symbol U1 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(83.82 mm, 198.12 mm): Symbol C8 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(83.82 mm, 198.12 mm): Symbol C8 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(83.82 mm, 222.25 mm): Symbol U1 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(83.82 mm, 222.25 mm): Symbol U1 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(85.09 mm, 144.78 mm): Symbol R4 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(85.09 mm, 144.78 mm): Symbol R4 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(85.09 mm, 208.28 mm): Symbol R5 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(85.09 mm, 208.28 mm): Symbol R5 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(91.44 mm, 24.13 mm): Symbol #PWR04 [+5V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(91.44 mm, 45.72 mm): Symbol C5 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(91.44 mm, 45.72 mm): Symbol C5 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(91.44 mm, 54.61 mm): Symbol #PWR05 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(102.87 mm, 24.13 mm): Symbol #PWR02 [+5V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(102.87 mm, 29.21 mm): Symbol R7 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(102.87 mm, 29.21 mm): Symbol R7 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'LED_SMD'
+    ; warning
+    @(102.87 mm, 44.45 mm): Symbol D2 [LED]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(102.87 mm, 44.45 mm): Symbol D2 [LED]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(102.87 mm, 54.61 mm): Symbol #PWR03 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(102.87 mm, 158.75 mm): Symbol R9 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(102.87 mm, 158.75 mm): Symbol R9 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(102.87 mm, 222.25 mm): Symbol R10 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(102.87 mm, 222.25 mm): Symbol R10 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(104.14 mm, 115.57 mm): Symbol R8 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(104.14 mm, 115.57 mm): Symbol R8 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(109.22 mm, 53.34 mm): Symbol #FLG03 [PWR_FLAG]
+[footprint_link_issues]: The current configuration does not include the footprint library 'MountingHole'
+    ; warning
+    @(125.73 mm, 24.13 mm): Symbol H1 [MountingHole_Pad]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Mechanical'
+    ; warning
+    @(125.73 mm, 24.13 mm): Symbol H1 [MountingHole_Pad]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(125.73 mm, 35.56 mm): Symbol #PWR049 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'MountingHole'
+    ; warning
+    @(140.97 mm, 46.99 mm): Symbol H2 [MountingHole]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Mechanical'
+    ; warning
+    @(140.97 mm, 46.99 mm): Symbol H2 [MountingHole]
+[footprint_link_issues]: The current configuration does not include the footprint library 'MountingHole'
+    ; warning
+    @(140.97 mm, 53.34 mm): Symbol H5 [MountingHole]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Mechanical'
+    ; warning
+    @(140.97 mm, 53.34 mm): Symbol H5 [MountingHole]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_PinHeader_2.54mm'
+    ; warning
+    @(162.56 mm, 151.13 mm): Symbol J1 [Conn_01x04_Socket]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Connector'
+    ; warning
+    @(162.56 mm, 151.13 mm): Symbol J1 [Conn_01x04_Socket]
+[footprint_link_issues]: The current configuration does not include the footprint library 'MountingHole'
+    ; warning
+    @(166.37 mm, 46.99 mm): Symbol H3 [MountingHole]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Mechanical'
+    ; warning
+    @(166.37 mm, 46.99 mm): Symbol H3 [MountingHole]
+[footprint_link_issues]: The current configuration does not include the footprint library 'MountingHole'
+    ; warning
+    @(166.37 mm, 53.34 mm): Symbol H4 [MountingHole]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Mechanical'
+    ; warning
+    @(166.37 mm, 53.34 mm): Symbol H4 [MountingHole]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(168.91 mm, 173.99 mm): Symbol #PWR041 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(171.45 mm, 133.35 mm): Symbol #PWR040 [+5V]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(177.80 mm, 133.35 mm): Symbol #PWR042 [+5V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(177.80 mm, 139.70 mm): Symbol R17 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(177.80 mm, 139.70 mm): Symbol R17 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'my_lib'
+    ; warning
+    @(177.80 mm, 166.37 mm): Symbol SW1 [1825910-6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'my_lib'
+    ; warning
+    @(177.80 mm, 166.37 mm): Symbol SW1 [1825910-6]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(177.80 mm, 177.80 mm): Symbol #PWR043 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(177.80 mm, 266.70 mm): Symbol C9 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(177.80 mm, 266.70 mm): Symbol C9 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(177.80 mm, 274.32 mm): Symbol #PWR046 [GND]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(185.42 mm, 263.706 mm): Symbol C11 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(185.42 mm, 261.62 mm): Vertical Wire, length 2.086 mm
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(185.42 mm, 267.516 mm): Symbol C11 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(185.42 mm, 267.516 mm): Symbol C11 [C]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(185.42 mm, 271.326 mm): Vertical Wire, length 2.994 mm
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(185.42 mm, 274.32 mm): Symbol #PWR044 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(205.74 mm, 215.90 mm): Symbol #PWR034 [+5V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_SO'
+    ; warning
+    @(205.74 mm, 243.84 mm): Symbol IC2 [STM8S003F3P]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'MCU_ST_STM8'
+    ; warning
+    @(205.74 mm, 243.84 mm): Symbol IC2 [STM8S003F3P]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(205.74 mm, 274.32 mm): Symbol #PWR035 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(218.44 mm, 158.75 mm): Symbol #PWR033 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(219.71 mm, 25.40 mm): Symbol #PWR016 [+5V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(219.71 mm, 34.29 mm): Symbol C12 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(219.71 mm, 34.29 mm): Symbol C12 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(219.71 mm, 44.45 mm): Symbol #PWR017 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(219.71 mm, 80.01 mm): Symbol #PWR029 [+5V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(219.71 mm, 88.90 mm): Symbol C13 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(219.71 mm, 88.90 mm): Symbol C13 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(219.71 mm, 99.06 mm): Symbol #PWR030 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(228.60 mm, 134.62 mm): Symbol U2 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(228.60 mm, 134.62 mm): Symbol U2 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(228.60 mm, 151.13 mm): Symbol U2 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(228.60 mm, 151.13 mm): Symbol U2 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(229.87 mm, 115.57 mm): Symbol R13 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(229.87 mm, 115.57 mm): Symbol R13 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(231.14 mm, 25.40 mm): Symbol #PWR021 [+5V]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(231.14 mm, 44.45 mm): Symbol #PWR022 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(231.14 mm, 80.01 mm): Symbol #PWR031 [+5V]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(231.14 mm, 99.06 mm): Symbol #PWR032 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(233.68 mm, 35.56 mm): Symbol U3 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(233.68 mm, 35.56 mm): Symbol U3 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(233.68 mm, 88.90 mm): Symbol U2 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(233.68 mm, 88.90 mm): Symbol U2 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(237.49 mm, 62.23 mm): Symbol R12 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(237.49 mm, 62.23 mm): Symbol R12 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(242.57 mm, 171.45 mm): Symbol R11 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(242.57 mm, 171.45 mm): Symbol R11 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(242.57 mm, 274.32 mm): Symbol #PWR045 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(245.11 mm, 115.57 mm): Symbol R16 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(245.11 mm, 115.57 mm): Symbol R16 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(247.65 mm, 104.14 mm): Symbol C16 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(247.65 mm, 104.14 mm): Symbol C16 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Connector_JST'
+    ; warning
+    @(251.46 mm, 248.92 mm): Symbol X2 [Conn_01x03_Pin]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Connector'
+    ; warning
+    @(251.46 mm, 248.92 mm): Symbol X2 [Conn_01x03_Pin]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(255.27 mm, 50.80 mm): Symbol C15 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(255.27 mm, 50.80 mm): Symbol C15 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(255.27 mm, 62.23 mm): Symbol R15 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(255.27 mm, 62.23 mm): Symbol R15 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(255.27 mm, 127.00 mm): Symbol C17 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(255.27 mm, 127.00 mm): Symbol C17 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(255.27 mm, 137.16 mm): Symbol #PWR023 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(260.35 mm, 160.02 mm): Symbol C14 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(260.35 mm, 160.02 mm): Symbol C14 [C]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(260.35 mm, 171.45 mm): Symbol R14 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(260.35 mm, 171.45 mm): Symbol R14 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(265.43 mm, 73.66 mm): Symbol C19 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(265.43 mm, 73.66 mm): Symbol C19 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(265.43 mm, 83.82 mm): Symbol #PWR018 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(267.97 mm, 118.11 mm): Symbol U3 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(267.97 mm, 118.11 mm): Symbol U3 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(270.51 mm, 182.88 mm): Symbol C18 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(270.51 mm, 182.88 mm): Symbol C18 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(270.51 mm, 190.50 mm): Symbol #PWR026 [GND]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(274.32 mm, 232.41 mm): Symbol #PWR047 [+5V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(274.32 mm, 241.30 mm): Symbol C10 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(274.32 mm, 241.30 mm): Symbol C10 [C]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(274.32 mm, 251.46 mm): Symbol #PWR048 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(278.13 mm, 64.77 mm): Symbol U3 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(278.13 mm, 64.77 mm): Symbol U3 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(283.21 mm, 173.99 mm): Symbol U2 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(283.21 mm, 173.99 mm): Symbol U2 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(292.10 mm, 118.11 mm): Symbol R20 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(292.10 mm, 118.11 mm): Symbol R20 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(302.26 mm, 64.77 mm): Symbol R19 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(302.26 mm, 64.77 mm): Symbol R19 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(304.80 mm, 173.99 mm): Symbol R18 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(304.80 mm, 173.99 mm): Symbol R18 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(320.04 mm, 118.11 mm): Symbol U3 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(320.04 mm, 118.11 mm): Symbol U3 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(321.31 mm, 105.41 mm): Symbol R23 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(321.31 mm, 105.41 mm): Symbol R23 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(330.20 mm, 64.77 mm): Symbol U3 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(330.20 mm, 64.77 mm): Symbol U3 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(331.47 mm, 52.07 mm): Symbol R22 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(331.47 mm, 52.07 mm): Symbol R22 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'User_Footprint'
+    ; warning
+    @(335.28 mm, 173.99 mm): Symbol U2 [TL074]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Amplifier_Operational'
+    ; warning
+    @(335.28 mm, 173.99 mm): Symbol U2 [TL074]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(336.55 mm, 161.29 mm): Symbol R21 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(336.55 mm, 161.29 mm): Symbol R21 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(353.06 mm, 118.11 mm): Symbol R24 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(353.06 mm, 118.11 mm): Symbol R24 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(363.22 mm, 64.77 mm): Symbol R26 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(363.22 mm, 64.77 mm): Symbol R26 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(368.30 mm, 173.99 mm): Symbol R25 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(368.30 mm, 173.99 mm): Symbol R25 [R_US]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(372.11 mm, 95.25 mm): Symbol U4 [RGB_3535]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'my_lib'
+    ; warning
+    @(372.11 mm, 95.25 mm): Symbol U4 [RGB_3535]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(372.11 mm, 102.87 mm): Symbol U5 [RGB_3535]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'my_lib'
+    ; warning
+    @(372.11 mm, 102.87 mm): Symbol U5 [RGB_3535]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(372.11 mm, 110.49 mm): Symbol U6 [RGB_3535]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'my_lib'
+    ; warning
+    @(372.11 mm, 110.49 mm): Symbol U6 [RGB_3535]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(372.11 mm, 118.11 mm): Symbol Q1 [BC817]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Transistor_BJT'
+    ; warning
+    @(372.11 mm, 118.11 mm): Symbol Q1 [BC817]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(374.65 mm, 87.63 mm): Symbol #PWR024 [+12V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(374.65 mm, 133.35 mm): Symbol R27 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(374.65 mm, 133.35 mm): Symbol R27 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(374.65 mm, 143.51 mm): Symbol #PWR025 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(382.27 mm, 41.91 mm): Symbol U4 [RGB_3535]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'my_lib'
+    ; warning
+    @(382.27 mm, 41.91 mm): Symbol U4 [RGB_3535]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(382.27 mm, 49.53 mm): Symbol U5 [RGB_3535]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'my_lib'
+    ; warning
+    @(382.27 mm, 49.53 mm): Symbol U5 [RGB_3535]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(382.27 mm, 57.15 mm): Symbol U6 [RGB_3535]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'my_lib'
+    ; warning
+    @(382.27 mm, 57.15 mm): Symbol U6 [RGB_3535]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(382.27 mm, 64.77 mm): Symbol Q3 [BC817]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Transistor_BJT'
+    ; warning
+    @(382.27 mm, 64.77 mm): Symbol Q3 [BC817]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(384.81 mm, 34.29 mm): Symbol #PWR027 [+12V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(384.81 mm, 80.01 mm): Symbol R29 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(384.81 mm, 80.01 mm): Symbol R29 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(384.81 mm, 90.17 mm): Symbol #PWR019 [GND]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(387.35 mm, 151.13 mm): Symbol U4 [RGB_3535]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'my_lib'
+    ; warning
+    @(387.35 mm, 151.13 mm): Symbol U4 [RGB_3535]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(387.35 mm, 158.75 mm): Symbol U5 [RGB_3535]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'my_lib'
+    ; warning
+    @(387.35 mm, 158.75 mm): Symbol U5 [RGB_3535]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(387.35 mm, 166.37 mm): Symbol U6 [RGB_3535]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'my_lib'
+    ; warning
+    @(387.35 mm, 166.37 mm): Symbol U6 [RGB_3535]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Package_TO_SOT_SMD'
+    ; warning
+    @(387.35 mm, 173.99 mm): Symbol Q2 [BC817]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Transistor_BJT'
+    ; warning
+    @(387.35 mm, 173.99 mm): Symbol Q2 [BC817]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(389.89 mm, 144.78 mm): Symbol #PWR020 [+12V]
+[footprint_link_issues]: The current configuration does not include the footprint library 'Capacitor_SMD'
+    ; warning
+    @(389.89 mm, 189.23 mm): Symbol R28 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'Device'
+    ; warning
+    @(389.89 mm, 189.23 mm): Symbol R28 [R_US]
+[lib_symbol_issues]: The current configuration does not include the symbol library 'power'
+    ; warning
+    @(389.89 mm, 196.85 mm): Symbol #PWR028 [GND]
+
+ ** ERC messages: 236  Errors 0  Warnings 236
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
